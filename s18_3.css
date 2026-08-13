@@ -1,0 +1,123 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f5f5f5;
+  display: flex;
+  justify-content: center;
+  padding-top: 30px;
+  /* Dùng font Serif giống hệt hình ảnh mẫu */
+  font-family: "Times New Roman", Times, serif;
+}
+
+.todo-container {
+  width: 100%;
+  max-width: 550px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* Header màu đỏ đặc trưng */
+.header {
+  background-color: #ea3626;
+  padding: 30px 25px;
+  text-align: center;
+}
+
+.header h2 {
+  color: #ffffff;
+  font-size: 26px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  letter-spacing: 0.5px;
+}
+
+.input-group {
+  display: flex;
+}
+
+.input-group input {
+  flex: 1;
+  border: none;
+  padding: 10px 15px;
+  font-size: 17px;
+  outline: none;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.input-group button {
+  padding: 10px 30px;
+  background-color: #d8d8d8;
+  border: none;
+  font-size: 17px;
+  color: #333;
+  cursor: pointer;
+  font-family: "Times New Roman", Times, serif;
+}
+
+.input-group button:hover {
+  background-color: #c0c0c0;
+}
+
+/* Danh sách công việc */
+ul {
+  list-style: none;
+}
+
+ul li {
+  position: relative;
+  padding: 14px 45px 14px 50px;
+  font-size: 19px;
+  color: #000;
+  cursor: pointer;
+  background-color: #ffffff;
+  user-select: none;
+}
+
+/* Xen kẽ màu dòng */
+ul li:nth-child(even) {
+  background-color: #ededed;
+}
+
+/* Trạng thái đã hoàn thành (Xám đậm + Gạch ngang) */
+ul li.checked {
+  background-color: #808080 !important;
+  color: #ffffff;
+  text-decoration: line-through;
+}
+
+/* Dấu tick trắng bên trái */
+ul li.checked::before {
+  content: '';
+  position: absolute;
+  border-color: #ffffff;
+  border-style: solid;
+  border-width: 0 2px 2px 0;
+  top: 15px;
+  left: 20px;
+  transform: rotate(45deg);
+  height: 12px;
+  width: 6px;
+}
+
+/* Nút Xóa (X) ở bên phải */
+.close-btn {
+  position: absolute;
+  right: 0;
+  top: 0;
+  padding: 14px 18px;
+  font-size: 18px;
+  color: #666;
+  font-weight: bold;
+}
+
+.close-btn:hover {
+  background-color: #ea3626;
+  color: white;
+}
+
+ul li.checked .close-btn {
+  color: #fff;
+}
